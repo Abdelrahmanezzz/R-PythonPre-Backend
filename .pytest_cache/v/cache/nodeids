@@ -1,0 +1,13 @@
+[
+  "tests/test_auth.py::test_login_invalid",
+  "tests/test_auth.py::test_login_success",
+  "tests/test_auth.py::test_register_success",
+  "tests/test_books.py::test_create_book_admin",
+  "tests/test_books.py::test_create_book_member_forbidden",
+  "tests/test_books.py::test_delete_book",
+  "tests/test_books.py::test_get_books",
+  "tests/test_books.py::test_update_book",
+  "tests/test_borrow.py::test_borrow_limit",
+  "tests/test_borrow.py::test_borrow_success",
+  "tests/test_borrow.py::test_return_book"
+]

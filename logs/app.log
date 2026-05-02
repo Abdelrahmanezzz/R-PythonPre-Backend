@@ -1,0 +1,565 @@
+2026-04-25 22:43:50,008 | INFO     | library.middleware | GET /health | Status: 200 | Duration: 0.004s
+2026-04-25 22:43:59,415 | INFO     | library.middleware | GET /stats | Status: 200 | Duration: 0.0s
+2026-04-30 23:27:43,113 | INFO | library.main | application startup complete
+2026-04-30 23:27:43,461 | INFO | library.auth | user registered: testuser
+2026-04-30 23:27:43,462 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.346s
+2026-04-30 23:27:43,464 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:27:43,472 | INFO | library.main | application startup complete
+2026-04-30 23:27:43,694 | INFO | library.auth | user registered: loginuser
+2026-04-30 23:27:43,694 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.22s
+2026-04-30 23:27:43,697 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:27:43,916 | INFO | library.auth | user logged in: loginuser
+2026-04-30 23:27:43,918 | INFO | library.middleware | POST /auth/login | status: 200 | duration: 0.221s
+2026-04-30 23:27:43,918 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:27:43,926 | INFO | library.main | application startup complete
+2026-04-30 23:27:43,930 | WARNING | library.auth | failed login attempt: fake
+2026-04-30 23:27:43,930 | INFO | library.middleware | POST /auth/login | status: 401 | duration: 0.003s
+2026-04-30 23:27:43,931 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 401 Unauthorized"
+2026-04-30 23:29:40,945 | INFO | library.main | application startup complete
+2026-04-30 23:29:41,238 | INFO | library.auth | user registered: testuser
+2026-04-30 23:29:41,239 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.293s
+2026-04-30 23:29:41,239 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:29:41,248 | INFO | library.main | application startup complete
+2026-04-30 23:29:41,466 | INFO | library.auth | user registered: loginuser
+2026-04-30 23:29:41,466 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.216s
+2026-04-30 23:29:41,468 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:29:41,683 | INFO | library.auth | user logged in: loginuser
+2026-04-30 23:29:41,683 | INFO | library.middleware | POST /auth/login | status: 200 | duration: 0.216s
+2026-04-30 23:29:41,685 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:29:41,699 | INFO | library.main | application startup complete
+2026-04-30 23:29:41,702 | WARNING | library.auth | failed login attempt: fake
+2026-04-30 23:29:41,702 | INFO | library.middleware | POST /auth/login | status: 401 | duration: 0.003s
+2026-04-30 23:29:41,704 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 401 Unauthorized"
+2026-04-30 23:29:41,709 | INFO | library.main | application startup complete
+2026-04-30 23:29:41,934 | INFO | library.auth | user registered: adminuser
+2026-04-30 23:29:41,934 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.222s
+2026-04-30 23:29:41,935 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:29:42,082 | INFO | library.main | application startup complete
+2026-04-30 23:29:42,318 | INFO | library.auth | user registered: memberuser
+2026-04-30 23:29:42,318 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.231s
+2026-04-30 23:29:42,320 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:29:42,535 | INFO | library.auth | user logged in: memberuser
+2026-04-30 23:29:42,535 | INFO | library.middleware | POST /auth/login | status: 200 | duration: 0.215s
+2026-04-30 23:29:42,535 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:29:42,540 | INFO | library.middleware | POST /books/ | status: 403 | duration: 0.003s
+2026-04-30 23:29:42,540 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 403 Forbidden"
+2026-04-30 23:29:42,546 | INFO | library.main | application startup complete
+2026-04-30 23:29:44,578 | INFO | library.middleware | GET /books/ | status: 200 | duration: 2.031s
+2026-04-30 23:29:44,579 | INFO | httpx | HTTP Request: GET http://testserver/books/ "HTTP/1.1 200 OK"
+2026-04-30 23:29:44,585 | INFO | library.main | application startup complete
+2026-04-30 23:29:44,803 | INFO | library.auth | user registered: adminuser
+2026-04-30 23:29:44,803 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.217s
+2026-04-30 23:29:44,804 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:29:44,817 | INFO | library.main | application startup complete
+2026-04-30 23:29:45,034 | INFO | library.auth | user registered: adminuser
+2026-04-30 23:29:45,034 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.216s
+2026-04-30 23:29:45,035 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:30:54,294 | INFO | library.main | application startup complete
+2026-04-30 23:30:54,586 | INFO | library.auth | user registered: testuser
+2026-04-30 23:30:54,586 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.289s
+2026-04-30 23:30:54,587 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:30:54,596 | INFO | library.main | application startup complete
+2026-04-30 23:30:54,817 | INFO | library.auth | user registered: loginuser
+2026-04-30 23:30:54,817 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.22s
+2026-04-30 23:30:54,817 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:30:55,039 | INFO | library.auth | user logged in: loginuser
+2026-04-30 23:30:55,039 | INFO | library.middleware | POST /auth/login | status: 200 | duration: 0.221s
+2026-04-30 23:30:55,042 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:30:55,057 | INFO | library.main | application startup complete
+2026-04-30 23:30:55,061 | WARNING | library.auth | failed login attempt: fake
+2026-04-30 23:30:55,063 | INFO | library.middleware | POST /auth/login | status: 401 | duration: 0.004s
+2026-04-30 23:30:55,063 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 401 Unauthorized"
+2026-04-30 23:30:55,069 | INFO | library.main | application startup complete
+2026-04-30 23:30:55,294 | INFO | library.auth | user registered: adminuser
+2026-04-30 23:30:55,294 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.223s
+2026-04-30 23:30:55,294 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:30:55,522 | INFO | library.auth | user logged in: adminuser
+2026-04-30 23:30:55,523 | INFO | library.middleware | POST /auth/login | status: 200 | duration: 0.217s
+2026-04-30 23:30:55,523 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:30:57,549 | INFO | library.books | book created id=1
+2026-04-30 23:30:57,549 | INFO | library.middleware | POST /books/ | status: 201 | duration: 2.024s
+2026-04-30 23:30:57,550 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 201 Created"
+2026-04-30 23:30:57,559 | INFO | library.main | application startup complete
+2026-04-30 23:30:57,778 | INFO | library.auth | user registered: memberuser
+2026-04-30 23:30:57,779 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.219s
+2026-04-30 23:30:57,779 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:30:57,993 | INFO | library.auth | user logged in: memberuser
+2026-04-30 23:30:57,993 | INFO | library.middleware | POST /auth/login | status: 200 | duration: 0.212s
+2026-04-30 23:30:57,995 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:30:57,997 | INFO | library.middleware | POST /books/ | status: 403 | duration: 0.002s
+2026-04-30 23:30:57,997 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 403 Forbidden"
+2026-04-30 23:30:58,004 | INFO | library.main | application startup complete
+2026-04-30 23:30:58,009 | INFO | library.middleware | GET /books/ | status: 200 | duration: 0.005s
+2026-04-30 23:30:58,009 | INFO | httpx | HTTP Request: GET http://testserver/books/ "HTTP/1.1 200 OK"
+2026-04-30 23:30:58,015 | INFO | library.main | application startup complete
+2026-04-30 23:30:58,232 | INFO | library.auth | user registered: adminuser
+2026-04-30 23:30:58,233 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.218s
+2026-04-30 23:30:58,234 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:30:58,447 | INFO | library.auth | user logged in: adminuser
+2026-04-30 23:30:58,449 | INFO | library.middleware | POST /auth/login | status: 200 | duration: 0.213s
+2026-04-30 23:30:58,449 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:30:58,454 | INFO | library.books | book created id=2
+2026-04-30 23:30:58,455 | INFO | library.middleware | POST /books/ | status: 201 | duration: 0.006s
+2026-04-30 23:30:58,456 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 201 Created"
+2026-04-30 23:30:58,468 | INFO | library.books | book updated id=2
+2026-04-30 23:30:58,470 | INFO | library.middleware | PUT /books/2 | status: 200 | duration: 0.014s
+2026-04-30 23:30:58,470 | INFO | httpx | HTTP Request: PUT http://testserver/books/2 "HTTP/1.1 200 OK"
+2026-04-30 23:30:58,476 | INFO | library.main | application startup complete
+2026-04-30 23:30:58,692 | INFO | library.auth | user registered: adminuser
+2026-04-30 23:30:58,694 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.219s
+2026-04-30 23:30:58,695 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:30:58,915 | INFO | library.auth | user logged in: adminuser
+2026-04-30 23:30:58,915 | INFO | library.middleware | POST /auth/login | status: 200 | duration: 0.218s
+2026-04-30 23:30:58,917 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:30:58,920 | INFO | library.books | book created id=3
+2026-04-30 23:30:58,922 | INFO | library.middleware | POST /books/ | status: 201 | duration: 0.005s
+2026-04-30 23:30:58,922 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 201 Created"
+2026-04-30 23:30:58,937 | INFO | library.books | book deleted id=3
+2026-04-30 23:30:58,940 | INFO | library.middleware | DELETE /books/3 | status: 200 | duration: 0.016s
+2026-04-30 23:30:58,941 | INFO | httpx | HTTP Request: DELETE http://testserver/books/3 "HTTP/1.1 200 OK"
+2026-04-30 23:31:47,564 | INFO | library.main | application startup complete
+2026-04-30 23:31:47,847 | INFO | library.auth | user registered: testuser
+2026-04-30 23:31:47,847 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.282s
+2026-04-30 23:31:47,849 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:31:47,856 | INFO | library.main | application startup complete
+2026-04-30 23:31:48,076 | INFO | library.auth | user registered: loginuser
+2026-04-30 23:31:48,076 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.219s
+2026-04-30 23:31:48,076 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:31:48,300 | INFO | library.auth | user logged in: loginuser
+2026-04-30 23:31:48,301 | INFO | library.middleware | POST /auth/login | status: 200 | duration: 0.224s
+2026-04-30 23:31:48,302 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:31:48,316 | INFO | library.main | application startup complete
+2026-04-30 23:31:48,321 | WARNING | library.auth | failed login attempt: fake
+2026-04-30 23:31:48,322 | INFO | library.middleware | POST /auth/login | status: 401 | duration: 0.006s
+2026-04-30 23:31:48,322 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 401 Unauthorized"
+2026-04-30 23:31:48,327 | INFO | library.main | application startup complete
+2026-04-30 23:31:48,547 | INFO | library.auth | user registered: adminuser
+2026-04-30 23:31:48,549 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.219s
+2026-04-30 23:31:48,549 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:31:48,766 | INFO | library.auth | user logged in: adminuser
+2026-04-30 23:31:48,767 | INFO | library.middleware | POST /auth/login | status: 200 | duration: 0.216s
+2026-04-30 23:31:48,767 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:31:50,791 | INFO | library.books | book created id=1
+2026-04-30 23:31:50,792 | INFO | library.middleware | POST /books/ | status: 201 | duration: 2.023s
+2026-04-30 23:31:50,799 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 201 Created"
+2026-04-30 23:31:50,806 | INFO | library.main | application startup complete
+2026-04-30 23:31:51,026 | INFO | library.auth | user registered: memberuser
+2026-04-30 23:31:51,026 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.219s
+2026-04-30 23:31:51,026 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:31:51,240 | INFO | library.auth | user logged in: memberuser
+2026-04-30 23:31:51,241 | INFO | library.middleware | POST /auth/login | status: 200 | duration: 0.214s
+2026-04-30 23:31:51,241 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:31:51,245 | INFO | library.middleware | POST /books/ | status: 403 | duration: 0.003s
+2026-04-30 23:31:51,245 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 403 Forbidden"
+2026-04-30 23:31:51,250 | INFO | library.main | application startup complete
+2026-04-30 23:31:51,256 | INFO | library.middleware | GET /books/ | status: 200 | duration: 0.004s
+2026-04-30 23:31:51,256 | INFO | httpx | HTTP Request: GET http://testserver/books/ "HTTP/1.1 200 OK"
+2026-04-30 23:31:51,263 | INFO | library.main | application startup complete
+2026-04-30 23:31:51,480 | INFO | library.auth | user registered: adminuser
+2026-04-30 23:31:51,480 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.218s
+2026-04-30 23:31:51,482 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:31:51,695 | INFO | library.auth | user logged in: adminuser
+2026-04-30 23:31:51,696 | INFO | library.middleware | POST /auth/login | status: 200 | duration: 0.213s
+2026-04-30 23:31:51,697 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:31:51,703 | INFO | library.books | book created id=2
+2026-04-30 23:31:51,703 | INFO | library.middleware | POST /books/ | status: 201 | duration: 0.007s
+2026-04-30 23:31:51,704 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 201 Created"
+2026-04-30 23:31:51,711 | INFO | library.books | book updated id=2
+2026-04-30 23:31:51,711 | INFO | library.middleware | PUT /books/2 | status: 200 | duration: 0.007s
+2026-04-30 23:31:51,712 | INFO | httpx | HTTP Request: PUT http://testserver/books/2 "HTTP/1.1 200 OK"
+2026-04-30 23:31:51,718 | INFO | library.main | application startup complete
+2026-04-30 23:31:51,936 | INFO | library.auth | user registered: adminuser
+2026-04-30 23:31:51,936 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.217s
+2026-04-30 23:31:51,937 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:31:52,154 | INFO | library.auth | user logged in: adminuser
+2026-04-30 23:31:52,154 | INFO | library.middleware | POST /auth/login | status: 200 | duration: 0.214s
+2026-04-30 23:31:52,155 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:31:52,160 | INFO | library.books | book created id=3
+2026-04-30 23:31:52,161 | INFO | library.middleware | POST /books/ | status: 201 | duration: 0.005s
+2026-04-30 23:31:52,161 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 201 Created"
+2026-04-30 23:31:52,171 | INFO | library.books | book deleted id=3
+2026-04-30 23:31:52,172 | INFO | library.middleware | DELETE /books/3 | status: 200 | duration: 0.011s
+2026-04-30 23:31:52,172 | INFO | httpx | HTTP Request: DELETE http://testserver/books/3 "HTTP/1.1 200 OK"
+2026-04-30 23:31:52,178 | INFO | library.main | application startup complete
+2026-04-30 23:31:52,396 | INFO | library.auth | user registered: adminuser
+2026-04-30 23:31:52,396 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.216s
+2026-04-30 23:31:52,398 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:31:52,611 | INFO | library.auth | user logged in: adminuser
+2026-04-30 23:31:52,611 | INFO | library.middleware | POST /auth/login | status: 200 | duration: 0.212s
+2026-04-30 23:31:52,613 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:31:52,619 | INFO | library.books | book created id=4
+2026-04-30 23:31:52,620 | INFO | library.middleware | POST /books/ | status: 201 | duration: 0.007s
+2026-04-30 23:31:52,621 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 201 Created"
+2026-04-30 23:31:52,845 | INFO | library.auth | user registered: memberuser
+2026-04-30 23:31:52,846 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.225s
+2026-04-30 23:31:52,846 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:31:53,061 | INFO | library.auth | user logged in: memberuser
+2026-04-30 23:31:53,061 | INFO | library.middleware | POST /auth/login | status: 200 | duration: 0.215s
+2026-04-30 23:31:53,063 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:31:53,091 | INFO | library.borrow | book borrowed user=8 book=4
+2026-04-30 23:31:53,093 | INFO | library.middleware | POST /borrow/4 | status: 200 | duration: 0.029s
+2026-04-30 23:31:53,094 | INFO | httpx | HTTP Request: POST http://testserver/borrow/4 "HTTP/1.1 200 OK"
+2026-04-30 23:31:53,100 | INFO | library.main | application startup complete
+2026-04-30 23:31:53,315 | INFO | library.auth | user registered: adminuser
+2026-04-30 23:31:53,317 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.216s
+2026-04-30 23:31:53,317 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:31:53,539 | INFO | library.auth | user logged in: adminuser
+2026-04-30 23:31:53,539 | INFO | library.middleware | POST /auth/login | status: 200 | duration: 0.211s
+2026-04-30 23:31:53,541 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:31:53,547 | INFO | library.books | book created id=5
+2026-04-30 23:31:53,548 | INFO | library.middleware | POST /books/ | status: 201 | duration: 0.006s
+2026-04-30 23:31:53,548 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 201 Created"
+2026-04-30 23:31:53,762 | INFO | library.auth | user registered: memberuser
+2026-04-30 23:31:53,763 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.215s
+2026-04-30 23:31:53,764 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:31:53,976 | INFO | library.auth | user logged in: memberuser
+2026-04-30 23:31:53,978 | INFO | library.middleware | POST /auth/login | status: 200 | duration: 0.214s
+2026-04-30 23:31:53,978 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:31:53,983 | INFO | library.borrow | book borrowed user=10 book=5
+2026-04-30 23:31:53,983 | INFO | library.middleware | POST /borrow/5 | status: 200 | duration: 0.004s
+2026-04-30 23:31:53,985 | INFO | httpx | HTTP Request: POST http://testserver/borrow/5 "HTTP/1.1 200 OK"
+2026-04-30 23:31:53,988 | INFO | library.middleware | POST /borrow/5 | status: 400 | duration: 0.003s
+2026-04-30 23:31:53,990 | INFO | httpx | HTTP Request: POST http://testserver/borrow/5 "HTTP/1.1 400 Bad Request"
+2026-04-30 23:31:53,994 | INFO | library.middleware | POST /borrow/5 | status: 400 | duration: 0.003s
+2026-04-30 23:31:53,994 | INFO | httpx | HTTP Request: POST http://testserver/borrow/5 "HTTP/1.1 400 Bad Request"
+2026-04-30 23:31:53,999 | INFO | library.middleware | POST /borrow/5 | status: 400 | duration: 0.003s
+2026-04-30 23:31:53,999 | INFO | httpx | HTTP Request: POST http://testserver/borrow/5 "HTTP/1.1 400 Bad Request"
+2026-04-30 23:31:54,004 | INFO | library.main | application startup complete
+2026-04-30 23:31:54,221 | INFO | library.auth | user registered: adminuser
+2026-04-30 23:31:54,222 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.216s
+2026-04-30 23:31:54,223 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:31:54,437 | INFO | library.auth | user logged in: adminuser
+2026-04-30 23:31:54,437 | INFO | library.middleware | POST /auth/login | status: 200 | duration: 0.213s
+2026-04-30 23:31:54,437 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:31:54,443 | INFO | library.books | book created id=6
+2026-04-30 23:31:54,445 | INFO | library.middleware | POST /books/ | status: 201 | duration: 0.006s
+2026-04-30 23:31:54,446 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 201 Created"
+2026-04-30 23:31:54,659 | INFO | library.auth | user registered: memberuser
+2026-04-30 23:31:54,661 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.215s
+2026-04-30 23:31:54,661 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:31:54,874 | INFO | library.auth | user logged in: memberuser
+2026-04-30 23:31:54,875 | INFO | library.middleware | POST /auth/login | status: 200 | duration: 0.214s
+2026-04-30 23:31:54,875 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:31:54,882 | INFO | library.borrow | book borrowed user=12 book=6
+2026-04-30 23:31:54,883 | INFO | library.middleware | POST /borrow/6 | status: 200 | duration: 0.007s
+2026-04-30 23:31:54,883 | INFO | httpx | HTTP Request: POST http://testserver/borrow/6 "HTTP/1.1 200 OK"
+2026-04-30 23:31:54,896 | INFO | library.borrow | book returned user=12 book=6
+2026-04-30 23:31:54,898 | INFO | library.middleware | POST /borrow/return/6 | status: 200 | duration: 0.013s
+2026-04-30 23:31:54,898 | INFO | httpx | HTTP Request: POST http://testserver/borrow/return/6 "HTTP/1.1 200 OK"
+2026-04-30 23:40:20,123 | INFO | library.auth | user registered: testuser
+2026-04-30 23:40:20,125 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:40:20,352 | INFO | library.auth | user registered: loginuser
+2026-04-30 23:40:20,352 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:40:20,572 | INFO | library.auth | user logged in: loginuser
+2026-04-30 23:40:20,573 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:40:20,582 | WARNING | library.auth | failed login attempt: fake
+2026-04-30 23:40:20,584 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 401 Unauthorized"
+2026-04-30 23:40:20,810 | INFO | library.auth | user registered: adminuser
+2026-04-30 23:40:20,810 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:40:21,033 | INFO | library.auth | user logged in: adminuser
+2026-04-30 23:40:21,035 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:40:23,056 | INFO | library.books | book created id=1
+2026-04-30 23:40:23,058 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 201 Created"
+2026-04-30 23:40:23,286 | INFO | library.auth | user registered: memberuser
+2026-04-30 23:40:23,287 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:40:23,503 | INFO | library.auth | user logged in: memberuser
+2026-04-30 23:40:23,505 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:40:23,508 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 403 Forbidden"
+2026-04-30 23:40:23,527 | INFO | httpx | HTTP Request: GET http://testserver/books/ "HTTP/1.1 200 OK"
+2026-04-30 23:40:23,750 | INFO | library.auth | user registered: adminuser
+2026-04-30 23:40:23,750 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:40:23,965 | INFO | library.auth | user logged in: adminuser
+2026-04-30 23:40:23,965 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:40:23,973 | INFO | library.books | book created id=2
+2026-04-30 23:40:23,975 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 201 Created"
+2026-04-30 23:40:23,982 | INFO | library.books | book updated id=2
+2026-04-30 23:40:23,984 | INFO | httpx | HTTP Request: PUT http://testserver/books/2 "HTTP/1.1 200 OK"
+2026-04-30 23:40:24,208 | INFO | library.auth | user registered: adminuser
+2026-04-30 23:40:24,209 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:40:24,424 | INFO | library.auth | user logged in: adminuser
+2026-04-30 23:40:24,426 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:40:24,430 | INFO | library.books | book created id=3
+2026-04-30 23:40:24,432 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 201 Created"
+2026-04-30 23:40:24,442 | INFO | library.books | book deleted id=3
+2026-04-30 23:40:24,443 | INFO | httpx | HTTP Request: DELETE http://testserver/books/3 "HTTP/1.1 200 OK"
+2026-04-30 23:40:24,667 | INFO | library.auth | user registered: adminuser
+2026-04-30 23:40:24,668 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:40:24,887 | INFO | library.auth | user logged in: adminuser
+2026-04-30 23:40:24,887 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:40:24,892 | INFO | library.books | book created id=4
+2026-04-30 23:40:24,895 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 201 Created"
+2026-04-30 23:40:25,129 | INFO | library.auth | user registered: memberuser
+2026-04-30 23:40:25,129 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:40:25,369 | INFO | library.auth | user logged in: memberuser
+2026-04-30 23:40:25,370 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:40:25,399 | INFO | library.borrow | book borrowed user=8 book=4
+2026-04-30 23:40:25,400 | INFO | httpx | HTTP Request: POST http://testserver/borrow/4 "HTTP/1.1 200 OK"
+2026-04-30 23:40:25,660 | INFO | library.auth | user registered: adminuser
+2026-04-30 23:40:25,661 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:40:25,879 | INFO | library.auth | user logged in: adminuser
+2026-04-30 23:40:25,880 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:40:25,887 | INFO | library.books | book created id=5
+2026-04-30 23:40:25,889 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 201 Created"
+2026-04-30 23:40:26,116 | INFO | library.auth | user registered: memberuser
+2026-04-30 23:40:26,116 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:40:26,333 | INFO | library.auth | user logged in: memberuser
+2026-04-30 23:40:26,334 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:40:26,346 | INFO | library.borrow | book borrowed user=10 book=5
+2026-04-30 23:40:26,347 | INFO | httpx | HTTP Request: POST http://testserver/borrow/5 "HTTP/1.1 200 OK"
+2026-04-30 23:40:26,351 | INFO | httpx | HTTP Request: POST http://testserver/borrow/5 "HTTP/1.1 400 Bad Request"
+2026-04-30 23:40:26,354 | INFO | httpx | HTTP Request: POST http://testserver/borrow/5 "HTTP/1.1 400 Bad Request"
+2026-04-30 23:40:26,360 | INFO | httpx | HTTP Request: POST http://testserver/borrow/5 "HTTP/1.1 400 Bad Request"
+2026-04-30 23:40:26,607 | INFO | library.auth | user registered: adminuser
+2026-04-30 23:40:26,609 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:40:26,843 | INFO | library.auth | user logged in: adminuser
+2026-04-30 23:40:26,845 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:40:26,856 | INFO | library.books | book created id=6
+2026-04-30 23:40:26,856 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 201 Created"
+2026-04-30 23:40:27,084 | INFO | library.auth | user registered: memberuser
+2026-04-30 23:40:27,086 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:40:27,304 | INFO | library.auth | user logged in: memberuser
+2026-04-30 23:40:27,304 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:40:27,322 | INFO | library.borrow | book borrowed user=12 book=6
+2026-04-30 23:40:27,324 | INFO | httpx | HTTP Request: POST http://testserver/borrow/6 "HTTP/1.1 200 OK"
+2026-04-30 23:40:27,352 | INFO | library.borrow | book returned user=12 book=6
+2026-04-30 23:40:27,352 | INFO | httpx | HTTP Request: POST http://testserver/borrow/return/6 "HTTP/1.1 200 OK"
+2026-04-30 23:42:10,427 | INFO | library.auth | user registered: testuser
+2026-04-30 23:42:10,429 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:42:10,653 | INFO | library.auth | user registered: loginuser
+2026-04-30 23:42:10,656 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:42:10,877 | INFO | library.auth | user logged in: loginuser
+2026-04-30 23:42:10,879 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:42:10,888 | WARNING | library.auth | failed login attempt: fake
+2026-04-30 23:42:10,888 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 401 Unauthorized"
+2026-04-30 23:42:11,115 | INFO | library.auth | user registered: adminuser
+2026-04-30 23:42:11,115 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:42:11,331 | INFO | library.auth | user logged in: adminuser
+2026-04-30 23:42:11,331 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:42:13,355 | INFO | library.books | book created id=1
+2026-04-30 23:42:13,356 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 201 Created"
+2026-04-30 23:42:13,583 | INFO | library.auth | user registered: memberuser
+2026-04-30 23:42:13,583 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:42:13,798 | INFO | library.auth | user logged in: memberuser
+2026-04-30 23:42:13,799 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:42:13,802 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 403 Forbidden"
+2026-04-30 23:42:13,815 | INFO | httpx | HTTP Request: GET http://testserver/books/ "HTTP/1.1 200 OK"
+2026-04-30 23:42:14,038 | INFO | library.auth | user registered: adminuser
+2026-04-30 23:42:14,039 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:42:14,252 | INFO | library.auth | user logged in: adminuser
+2026-04-30 23:42:14,253 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:42:14,259 | INFO | library.books | book created id=2
+2026-04-30 23:42:14,260 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 201 Created"
+2026-04-30 23:42:14,266 | INFO | library.books | book updated id=2
+2026-04-30 23:42:14,267 | INFO | httpx | HTTP Request: PUT http://testserver/books/2 "HTTP/1.1 200 OK"
+2026-04-30 23:42:14,488 | INFO | library.auth | user registered: adminuser
+2026-04-30 23:42:14,489 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:42:14,703 | INFO | library.auth | user logged in: adminuser
+2026-04-30 23:42:14,704 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:42:14,710 | INFO | library.books | book created id=3
+2026-04-30 23:42:14,710 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 201 Created"
+2026-04-30 23:42:14,720 | INFO | library.books | book deleted id=3
+2026-04-30 23:42:14,720 | INFO | httpx | HTTP Request: DELETE http://testserver/books/3 "HTTP/1.1 200 OK"
+2026-04-30 23:42:14,948 | INFO | library.auth | user registered: adminuser
+2026-04-30 23:42:14,950 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:42:15,165 | INFO | library.auth | user logged in: adminuser
+2026-04-30 23:42:15,169 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:42:15,174 | INFO | library.books | book created id=4
+2026-04-30 23:42:15,176 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 201 Created"
+2026-04-30 23:42:15,399 | INFO | library.auth | user registered: memberuser
+2026-04-30 23:42:15,400 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:42:15,622 | INFO | library.auth | user logged in: memberuser
+2026-04-30 23:42:15,622 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:42:15,646 | INFO | library.borrow | book borrowed user=8 book=4
+2026-04-30 23:42:15,647 | INFO | httpx | HTTP Request: POST http://testserver/borrow/4 "HTTP/1.1 200 OK"
+2026-04-30 23:42:15,869 | INFO | library.auth | user registered: adminuser
+2026-04-30 23:42:15,870 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:42:16,085 | INFO | library.auth | user logged in: adminuser
+2026-04-30 23:42:16,085 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:42:16,090 | INFO | library.books | book created id=5
+2026-04-30 23:42:16,091 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 201 Created"
+2026-04-30 23:42:16,305 | INFO | library.auth | user registered: memberuser
+2026-04-30 23:42:16,305 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:42:16,518 | INFO | library.auth | user logged in: memberuser
+2026-04-30 23:42:16,520 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:42:16,526 | INFO | library.borrow | book borrowed user=10 book=5
+2026-04-30 23:42:16,527 | INFO | httpx | HTTP Request: POST http://testserver/borrow/5 "HTTP/1.1 200 OK"
+2026-04-30 23:42:16,531 | INFO | httpx | HTTP Request: POST http://testserver/borrow/5 "HTTP/1.1 400 Bad Request"
+2026-04-30 23:42:16,535 | INFO | httpx | HTTP Request: POST http://testserver/borrow/5 "HTTP/1.1 400 Bad Request"
+2026-04-30 23:42:16,537 | INFO | httpx | HTTP Request: POST http://testserver/borrow/5 "HTTP/1.1 400 Bad Request"
+2026-04-30 23:42:16,758 | INFO | library.auth | user registered: adminuser
+2026-04-30 23:42:16,760 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:42:16,975 | INFO | library.auth | user logged in: adminuser
+2026-04-30 23:42:16,976 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:42:16,981 | INFO | library.books | book created id=6
+2026-04-30 23:42:16,981 | INFO | httpx | HTTP Request: POST http://testserver/books/ "HTTP/1.1 201 Created"
+2026-04-30 23:42:17,196 | INFO | library.auth | user registered: memberuser
+2026-04-30 23:42:17,197 | INFO | httpx | HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-04-30 23:42:17,411 | INFO | library.auth | user logged in: memberuser
+2026-04-30 23:42:17,412 | INFO | httpx | HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-04-30 23:42:17,418 | INFO | library.borrow | book borrowed user=12 book=6
+2026-04-30 23:42:17,419 | INFO | httpx | HTTP Request: POST http://testserver/borrow/6 "HTTP/1.1 200 OK"
+2026-04-30 23:42:17,425 | INFO | library.borrow | book returned user=12 book=6
+2026-04-30 23:42:17,425 | INFO | httpx | HTTP Request: POST http://testserver/borrow/return/6 "HTTP/1.1 200 OK"
+2026-04-30 22:57:41,638 | INFO | library.auth | user registered: testuser
+2026-04-30 23:03:28,114 | INFO | library.auth | user logged in: testuser
+2026-04-30 23:07:22,089 | INFO | library.auth | user logged in: testuser
+2026-05-01 16:11:53,793 | INFO | library.middleware | GET /books | status: 307 | duration: 0.0s
+2026-05-01 16:11:55,854 | INFO | library.middleware | GET /books/ | status: 200 | duration: 2.06s
+2026-05-01 16:12:37,539 | INFO | library.middleware | OPTIONS /auth/register | status: 200 | duration: 0.0s
+2026-05-01 16:12:37,868 | INFO | library.auth | user registered: Abdo
+2026-05-01 16:12:37,868 | INFO | library.middleware | POST /auth/register | status: 201 | duration: 0.326s
+2026-05-01 16:12:46,166 | INFO | library.middleware | OPTIONS /auth/login | status: 200 | duration: 0.0s
+2026-05-01 16:12:46,386 | INFO | library.auth | user logged in: Abdo
+2026-05-01 16:12:46,386 | INFO | library.middleware | POST /auth/login | status: 200 | duration: 0.218s
+2026-05-01 16:12:46,422 | INFO | library.middleware | OPTIONS /books | status: 200 | duration: 0.0s
+2026-05-01 16:12:46,424 | INFO | library.middleware | GET /books | status: 307 | duration: 0.0s
+2026-05-01 16:12:46,427 | INFO | library.middleware | OPTIONS /books/ | status: 200 | duration: 0.0s
+2026-05-01 16:12:46,429 | INFO | library.books | cache hit books:all
+2026-05-01 16:12:46,430 | INFO | library.middleware | GET /books/ | status: 200 | duration: 0.003s
+2026-05-01 16:12:53,358 | INFO | library.middleware | OPTIONS /borrow/3 | status: 200 | duration: 0.0s
+2026-05-01 16:12:53,397 | INFO | library.borrow | book borrowed user=6 book=3
+2026-05-01 16:12:53,397 | INFO | library.middleware | POST /borrow/3 | status: 200 | duration: 0.038s
+2026-05-01 16:13:02,058 | INFO | library.middleware | OPTIONS /borrow/6 | status: 200 | duration: 0.0s
+2026-05-01 16:13:02,074 | INFO | library.borrow | book borrowed user=6 book=6
+2026-05-01 16:13:02,074 | INFO | library.middleware | POST /borrow/6 | status: 200 | duration: 0.016s
+2026-05-01 16:14:05,516 | INFO | library.middleware | POST /borrow/6 | status: 400 | duration: 0.016s
+2026-05-01 16:14:17,100 | INFO | library.middleware | OPTIONS /borrow/my-history | status: 200 | duration: 0.0s
+2026-05-01 16:14:17,107 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.004s
+2026-05-01 16:14:19,667 | INFO | library.middleware | OPTIONS /borrow/return/3 | status: 200 | duration: 0.0s
+2026-05-01 16:14:19,675 | INFO | library.borrow | book returned user=6 book=3
+2026-05-01 16:14:19,675 | INFO | library.middleware | POST /borrow/return/3 | status: 200 | duration: 0.006s
+2026-05-01 16:14:19,687 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.003s
+2026-05-01 16:14:20,816 | INFO | library.middleware | OPTIONS /borrow/return/6 | status: 200 | duration: 0.0s
+2026-05-01 16:14:20,827 | INFO | library.borrow | book returned user=6 book=6
+2026-05-01 16:14:20,827 | INFO | library.middleware | POST /borrow/return/6 | status: 200 | duration: 0.008s
+2026-05-01 16:14:20,835 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.004s
+2026-05-01 16:14:22,446 | INFO | library.middleware | GET /books | status: 307 | duration: 0.001s
+2026-05-01 16:14:22,449 | INFO | library.middleware | GET /books/ | status: 200 | duration: 0.002s
+2026-05-01 16:14:28,985 | INFO | library.borrow | book borrowed user=6 book=6
+2026-05-01 16:14:28,993 | INFO | library.middleware | POST /borrow/6 | status: 200 | duration: 0.015s
+2026-05-01 16:16:08,109 | INFO | library.middleware | GET /books | status: 307 | duration: 0.0s
+2026-05-01 16:16:09,286 | INFO | library.middleware | GET /books | status: 307 | duration: 0.001s
+2026-05-01 16:16:10,146 | INFO | library.middleware | GET /books/ | status: 200 | duration: 2.034s
+2026-05-01 16:16:11,344 | INFO | library.books | cache hit books:all
+2026-05-01 16:16:11,344 | INFO | library.middleware | GET /books/ | status: 200 | duration: 2.05s
+2026-05-01 16:16:19,342 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.009s
+2026-05-01 16:16:22,977 | INFO | library.middleware | GET /books | status: 307 | duration: 0.0s
+2026-05-01 16:16:22,980 | INFO | library.books | cache hit books:all
+2026-05-01 16:16:22,980 | INFO | library.middleware | GET /books/ | status: 200 | duration: 0.001s
+2026-05-01 16:16:31,748 | INFO | library.borrow | book borrowed user=6 book=3
+2026-05-01 16:16:31,748 | INFO | library.middleware | POST /borrow/3 | status: 200 | duration: 0.018s
+2026-05-01 16:16:34,869 | INFO | library.middleware | POST /borrow/3 | status: 400 | duration: 0.006s
+2026-05-01 16:16:36,547 | INFO | library.middleware | OPTIONS /borrow/5 | status: 200 | duration: 0.0s
+2026-05-01 16:16:36,558 | INFO | library.borrow | book borrowed user=6 book=5
+2026-05-01 16:16:36,559 | INFO | library.middleware | POST /borrow/5 | status: 200 | duration: 0.012s
+2026-05-01 16:16:43,461 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.004s
+2026-05-01 16:16:44,928 | INFO | library.borrow | book returned user=6 book=6
+2026-05-01 16:16:44,928 | INFO | library.middleware | POST /borrow/return/6 | status: 200 | duration: 0.01s
+2026-05-01 16:16:44,937 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.004s
+2026-05-01 16:16:45,677 | INFO | library.borrow | book returned user=6 book=3
+2026-05-01 16:16:45,678 | INFO | library.middleware | POST /borrow/return/3 | status: 200 | duration: 0.008s
+2026-05-01 16:16:45,683 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.002s
+2026-05-01 16:16:48,246 | INFO | library.middleware | OPTIONS /borrow/return/5 | status: 200 | duration: 0.0s
+2026-05-01 16:16:48,256 | INFO | library.borrow | book returned user=6 book=5
+2026-05-01 16:16:48,256 | INFO | library.middleware | POST /borrow/return/5 | status: 200 | duration: 0.008s
+2026-05-01 16:16:48,265 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.005s
+2026-05-01 16:16:49,758 | INFO | library.middleware | GET /books | status: 307 | duration: 0.0s
+2026-05-01 16:16:49,761 | INFO | library.books | cache hit books:all
+2026-05-01 16:16:49,761 | INFO | library.middleware | GET /books/ | status: 200 | duration: 0.002s
+2026-05-01 16:16:53,114 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.009s
+2026-05-01 16:16:54,457 | INFO | library.middleware | GET /books | status: 307 | duration: 0.0s
+2026-05-01 16:16:54,458 | INFO | library.books | cache hit books:all
+2026-05-01 16:16:54,458 | INFO | library.middleware | GET /books/ | status: 200 | duration: 0.0s
+2026-05-01 16:17:27,396 | INFO | library.auth | user logged in: abdo3
+2026-05-01 16:17:27,396 | INFO | library.middleware | POST /auth/login | status: 200 | duration: 0.243s
+2026-05-01 16:17:27,414 | INFO | library.middleware | GET /books | status: 307 | duration: 0.0s
+2026-05-01 16:17:27,421 | INFO | library.middleware | GET /books/ | status: 200 | duration: 0.005s
+2026-05-01 16:17:29,904 | INFO | library.middleware | GET /books | status: 307 | duration: 0.0s
+2026-05-01 16:17:29,907 | INFO | library.books | cache hit books:all
+2026-05-01 16:17:29,907 | INFO | library.middleware | GET /books/ | status: 200 | duration: 0.001s
+2026-05-01 16:17:50,554 | INFO | library.middleware | OPTIONS /books | status: 200 | duration: 0.0s
+2026-05-01 16:17:50,556 | INFO | library.middleware | POST /books | status: 307 | duration: 0.0s
+2026-05-01 16:17:50,559 | INFO | library.middleware | OPTIONS /books/ | status: 200 | duration: 0.0s
+2026-05-01 16:17:50,569 | INFO | library.books | book created id=7
+2026-05-01 16:17:50,569 | INFO | library.middleware | POST /books/ | status: 201 | duration: 0.008s
+2026-05-01 16:17:50,582 | INFO | library.middleware | GET /books | status: 307 | duration: 0.0s
+2026-05-01 16:17:50,606 | INFO | library.middleware | GET /books/ | status: 200 | duration: 0.003s
+2026-05-01 16:17:58,126 | INFO | library.middleware | GET /books | status: 307 | duration: 0.0s
+2026-05-01 16:17:58,130 | INFO | library.books | cache hit books:all
+2026-05-01 16:17:58,130 | INFO | library.middleware | GET /books/ | status: 200 | duration: 0.002s
+2026-05-01 16:18:00,050 | INFO | library.middleware | OPTIONS /borrow/7 | status: 200 | duration: 0.0s
+2026-05-01 16:18:00,065 | INFO | library.borrow | book borrowed user=2 book=7
+2026-05-01 16:18:00,065 | INFO | library.middleware | POST /borrow/7 | status: 200 | duration: 0.013s
+2026-05-01 16:18:06,873 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.007s
+2026-05-01 16:18:08,759 | INFO | library.middleware | OPTIONS /borrow/return/7 | status: 200 | duration: 0.0s
+2026-05-01 16:18:08,771 | INFO | library.borrow | book returned user=2 book=7
+2026-05-01 16:18:08,774 | INFO | library.middleware | POST /borrow/return/7 | status: 200 | duration: 0.013s
+2026-05-01 16:18:08,780 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.002s
+2026-05-01 16:18:19,331 | INFO | library.auth | user logged in: Abdo
+2026-05-01 16:18:19,331 | INFO | library.middleware | POST /auth/login | status: 200 | duration: 0.226s
+2026-05-01 16:18:19,349 | INFO | library.middleware | GET /books | status: 307 | duration: 0.0s
+2026-05-01 16:18:19,354 | INFO | library.books | cache hit books:all
+2026-05-01 16:18:19,354 | INFO | library.middleware | GET /books/ | status: 200 | duration: 0.0s
+2026-05-01 16:18:22,620 | INFO | library.borrow | book borrowed user=6 book=7
+2026-05-01 16:18:22,620 | INFO | library.middleware | POST /borrow/7 | status: 200 | duration: 0.017s
+2026-05-01 16:23:34,210 | INFO | library.middleware | OPTIONS /auth/login | status: 200 | duration: 0.0s
+2026-05-01 16:23:34,471 | INFO | library.auth | user logged in: Abdo
+2026-05-01 16:23:34,471 | INFO | library.middleware | POST /auth/login | status: 200 | duration: 0.258s
+2026-05-01 16:23:34,519 | INFO | library.middleware | GET /books | status: 307 | duration: 0.0s
+2026-05-01 16:23:36,548 | INFO | library.middleware | GET /books/ | status: 200 | duration: 2.017s
+2026-05-01 16:23:53,029 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.014s
+2026-05-01 16:23:55,168 | INFO | library.middleware | GET /books | status: 307 | duration: 0.0s
+2026-05-01 16:23:55,171 | INFO | library.books | cache hit books:all
+2026-05-01 16:23:55,171 | INFO | library.middleware | GET /books/ | status: 200 | duration: 0.002s
+2026-05-01 16:24:24,433 | INFO | library.middleware | OPTIONS /borrow/my-history | status: 200 | duration: 0.0s
+2026-05-01 16:24:24,440 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.005s
+2026-05-01 16:24:25,172 | INFO | library.middleware | GET /books | status: 307 | duration: 0.0s
+2026-05-01 16:24:25,176 | INFO | library.books | cache hit books:all
+2026-05-01 16:24:25,176 | INFO | library.middleware | GET /books/ | status: 200 | duration: 0.002s
+2026-05-01 16:26:20,920 | INFO | library.middleware | GET /books | status: 307 | duration: 0.0s
+2026-05-01 16:26:20,927 | INFO | library.middleware | GET /books/ | status: 200 | duration: 0.006s
+2026-05-01 16:26:31,846 | INFO | library.middleware | GET /books | status: 307 | duration: 0.0s
+2026-05-01 16:26:31,857 | INFO | library.books | cache hit books:all
+2026-05-01 16:26:31,859 | INFO | library.middleware | GET /books/ | status: 200 | duration: 0.0s
+2026-05-01 16:26:32,795 | INFO | library.middleware | GET /books | status: 307 | duration: 0.0s
+2026-05-01 16:26:32,795 | INFO | library.books | cache hit books:all
+2026-05-01 16:26:32,795 | INFO | library.middleware | GET /books/ | status: 200 | duration: 0.0s
+2026-05-01 16:26:53,167 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.01s
+2026-05-01 16:26:55,651 | INFO | library.middleware | GET /books | status: 307 | duration: 0.0s
+2026-05-01 16:26:55,655 | INFO | library.books | cache hit books:all
+2026-05-01 16:26:55,657 | INFO | library.middleware | GET /books/ | status: 200 | duration: 0.002s
+2026-05-01 16:27:22,049 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.014s
+2026-05-01 16:27:34,218 | INFO | library.borrow | book returned user=6 book=7
+2026-05-01 16:27:34,220 | INFO | library.middleware | POST /borrow/return/7 | status: 200 | duration: 0.023s
+2026-05-01 16:27:34,229 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.004s
+2026-05-01 16:29:05,823 | INFO | library.middleware | OPTIONS /books | status: 200 | duration: 0.0s
+2026-05-01 16:29:05,826 | INFO | library.middleware | GET /books | status: 307 | duration: 0.0s
+2026-05-01 16:29:05,827 | INFO | library.middleware | OPTIONS /books/ | status: 200 | duration: 0.0s
+2026-05-01 16:29:05,838 | INFO | library.middleware | GET /books/ | status: 200 | duration: 0.009s
+2026-05-01 16:29:52,221 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.013s
+2026-05-01 16:29:55,104 | INFO | library.middleware | GET /books | status: 307 | duration: 0.0s
+2026-05-01 16:29:55,107 | INFO | library.books | cache hit books:all
+2026-05-01 16:29:55,107 | INFO | library.middleware | GET /books/ | status: 200 | duration: 0.001s
+2026-05-01 16:32:11,313 | INFO | library.middleware | GET /books | status: 307 | duration: 0.0s
+2026-05-01 16:32:11,315 | INFO | library.middleware | GET /books/ | status: 200 | duration: 0.0s
+2026-05-01 16:32:11,802 | INFO | library.middleware | GET /books | status: 307 | duration: 0.0s
+2026-05-01 16:32:11,805 | INFO | library.books | cache hit books:all
+2026-05-01 16:32:11,805 | INFO | library.middleware | GET /books/ | status: 200 | duration: 0.0s
+2026-05-01 16:33:14,206 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.011s
+2026-05-01 16:46:59,693 | INFO | library.middleware | OPTIONS /borrow/my-history | status: 200 | duration: 0.0s
+2026-05-01 16:46:59,705 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.013s
+2026-05-01 16:47:00,271 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.005s
+2026-05-01 16:56:21,934 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.01s
+2026-05-01 16:56:32,563 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.009s
+2026-05-01 16:56:58,968 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.013s
+2026-05-01 16:57:09,537 | INFO | library.middleware | OPTIONS /borrow/my-history | status: 200 | duration: 0.0s
+2026-05-01 16:57:09,549 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.008s
+2026-05-01 16:57:13,541 | INFO | library.middleware | GET /borrow/my-history | status: 200 | duration: 0.01s
+2026-05-01 16:58:10,958 | INFO | library.middleware | OPTIONS /books | status: 200 | duration: 0.0s
+2026-05-01 16:58:10,958 | INFO | library.middleware | GET /books | status: 307 | duration: 0.0s
+2026-05-01 16:58:10,958 | INFO | library.middleware | OPTIONS /books/ | status: 200 | duration: 0.0s
+2026-05-01 16:58:10,969 | INFO | library.middleware | GET /books/ | status: 200 | duration: 0.005s
+2026-05-01 17:16:23,591 | INFO | library.middleware | OPTIONS /books | status: 200 | duration: 0.0s
+2026-05-01 17:16:23,598 | INFO | library.middleware | GET /books | status: 307 | duration: 0.0s
+2026-05-01 17:16:23,598 | INFO | library.middleware | OPTIONS /books/ | status: 200 | duration: 0.0s
+2026-05-01 17:16:25,643 | INFO | library.middleware | GET /books/ | status: 200 | duration: 2.045s
