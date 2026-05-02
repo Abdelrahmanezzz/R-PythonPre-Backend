@@ -1,4 +1,5 @@
 from fastapi import FastAPI, Depends
+from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy import text
 import logging
 
@@ -9,21 +10,31 @@ from app.core.dependencies import get_current_user, get_current_admin
 from app.core.logger import setup_logger
 from app.core.middleware import log_requests
 from app.monitoring.metrics import get_stats
+from contextlib import asynccontextmanager
 
 
 setup_logger()
 logger = logging.getLogger("library.main")
 
-app = FastAPI(title="library management system")
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    Base.metadata.create_all(bind=engine)
+    yield
+
+app = FastAPI(
+    title="library management system",
+    lifespan=lifespan
+)
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 app.middleware("http")(log_requests)
-
-
-@app.on_event("startup")
-def startup():
-    Base.metadata.create_all(bind=engine)
-    logger.info("application startup complete")
-
 
 app.include_router(auth.router)
 app.include_router(books.router)

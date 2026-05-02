@@ -1,7 +1,7 @@
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.orm import Session
 from sqlalchemy.exc import SQLAlchemyError
-from datetime import datetime
+from datetime import datetime, timezone
 import logging
 
 from app.database.session import get_db
@@ -114,7 +114,7 @@ def return_book(
 
     try:
         record.is_returned = True
-        record.return_date = datetime.utcnow()
+        record.return_date = datetime.now(timezone.utc)
 
         book.available_copies += 1
 

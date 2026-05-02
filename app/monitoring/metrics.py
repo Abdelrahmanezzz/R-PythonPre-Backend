@@ -1,7 +1,7 @@
-from datetime import datetime
+from datetime import datetime, timezone
 
 
-_start_time = datetime.utcnow()
+_start_time = datetime.now(timezone.utc)
 
 _total_requests = 0
 _failed_requests = 0
@@ -17,7 +17,9 @@ def record_request(status_code: int) -> None:
 
 
 def get_stats() -> dict:
-    uptime_seconds = (datetime.utcnow() - _start_time).total_seconds()
+    uptime_seconds = (
+        datetime.now(timezone.utc) - _start_time
+    ).total_seconds()
 
     if _total_requests > 0:
         error_rate = round((_failed_requests / _total_requests) * 100, 2)
